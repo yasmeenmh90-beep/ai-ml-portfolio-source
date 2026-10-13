@@ -17,27 +17,58 @@ This is a **private** repository for the source package of my AI/ML engineering 
 
 **Reproducibility status: not yet verified.** The source has been uploaded as a ZIP; the repository does not yet expose an extracted file tree, and its exact startup instructions have not been confirmed from an inspected archive. The commands below are **inspection steps**, not a claim that the build succeeds.
 
-## Reproduction checklist for an authorized reviewer
+## Reproducible local setup — static portfolio
 
-1. Clone or download this private repository while signed in to an authorized GitHub account.
-2. Download and extract `Yasmeen_Portfolio_Site.zip`.
-3. Open the extracted directory and identify the entry point and dependencies:
-   - If `index.html` plus linked local CSS/JS files are at the site root, a static preview may be sufficient.
-   - If `package.json` is present, inspect its `scripts`, engine requirements and lockfile **before** deciding which install/build commands to run.
-4. Keep private values out of screenshots and commits; never publish tokens, API keys, `.env` files, or service credentials.
-5. Compare the resulting preview against https://yasmeenazmat.com/ and test navigation, images and links.
-6. Record the **exact** tested commands, dependency versions, observed outcome and remaining limitations here.
+The project owner's extracted-folder screenshot (14 October 2026) shows a conventional static website with the following root files:
 
-### Local test record — to complete after inspecting the ZIP
+```text
+Yasmeen_Portfolio_Site/
+├── index.html
+├── style.css
+├── script.js
+├── assets/
+├── favicon.ico
+├── favicon-192.png
+├── _headers
+├── robots.txt
+├── sitemap.xml
+└── additional optimization notes (.txt)
+```
 
-| Item | Status |
-|---|---|
-| Archive inventory and entry point | Pending |
-| Required runtimes/dependencies | Pending |
-| Exact installation and launch commands | Pending |
-| Clean-machine reproduction | Pending |
-| Comparison with deployed portfolio | Pending |
-| Secret scan and sanitization | Pending |
+**Requirements:** a computer with Python 3 and a modern browser. No `npm install`, Node.js, React build, API key or backend is needed for the observed static-file layout.
+
+### Steps for an authorized reviewer
+
+1. Sign in to GitHub with the account granted access to this private repository.
+2. Download the `Yasmeen_Portfolio_Site.zip` archive and extract it.
+3. Open Terminal in the extracted `Yasmeen_Portfolio_Site` directory containing `index.html`.
+4. Start a local HTTP server:
+
+   ```bash
+   python3 -m http.server 8000
+   ```
+
+5. Visit **http://localhost:8000/** in a browser. Leave Terminal open while testing.
+6. Inspect the homepage, featured projects, project filtering, responsive navigation, images, certificates, contact links, and browser console. Compare the content against **https://yasmeenazmat.com/**.
+7. Stop the server with **Ctrl+C**.
+
+**Alternative port:** If port 8000 is already occupied, run `python3 -m http.server 8001` and open `http://localhost:8001/`.
+
+**Hosting note:** Python's basic local server does not reproduce every Netlify-specific behavior; `_headers` rules and domain-level redirects/security policy must be assessed separately on the deployed site. Links tied to the live domain may behave differently on localhost.
+
+### Reproducibility verification record
+
+| Check | Status | Evidence |
+|---|---|---|
+| Root files and static entry point | **Observed** | User-provided Finder screenshot, 14 October 2026 |
+| Minimum local preview procedure | **Documented** | Python 3 HTTP server command above |
+| ZIP archive and source code independently inspected | **Not yet verified** | Folder screenshot, not file-by-file inspection |
+| Local site started successfully | **Awaiting user test** | Screenshot / terminal confirmation requested |
+| All assets and interactions match deployment | **Awaiting comparison** | Run local smoke tests and record issues |
+| Secret scan / sensitive content review | **Pending** | Verify archive before sharing access |
+| Netlify deployment configuration parity | **Not yet tested** | Deployed headers and redirects require separate checks |
+
+> **Accuracy statement:** This procedure is based on the visible static folder structure; its success is not yet demonstrated by a verified local test. The full source remains in the private ZIP, and the repository's public documentation separately describes limitations and historical evaluation results.
 
 ## Evaluation and limits
 
