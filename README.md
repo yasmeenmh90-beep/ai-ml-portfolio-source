@@ -15,7 +15,7 @@ This is a **private** repository for the source package of my AI/ML engineering 
 - `Yasmeen_Portfolio_Site.zip` — user-uploaded portfolio package.
 - `README.md` — review guide.
 
-**Reproducibility status: not yet verified.** The source has been uploaded as a ZIP; the repository does not yet expose an extracted file tree, and its exact startup instructions have not been confirmed from an inspected archive. The commands below are **inspection steps**, not a claim that the build succeeds.
+**Reproducibility status: instructions documented; extracted-source local run not independently verified.** The source has been uploaded as a ZIP; the repository does not yet expose an extracted file tree, and its exact startup instructions have not been confirmed from an inspected archive. The commands below are **inspection steps**, not a claim that the build succeeds.
 
 ## Reproducible local setup — static portfolio
 
@@ -69,6 +69,27 @@ Yasmeen_Portfolio_Site/
 | Netlify deployment configuration parity | **Not yet tested** | Deployed headers and redirects require separate checks |
 
 > **Accuracy statement:** This procedure is based on the visible static folder structure; its success is not yet demonstrated by a verified local test. The full source remains in the private ZIP, and the repository's public documentation separately describes limitations and historical evaluation results.
+
+## FlyRank assignment status — portal screenshots, 14 October 2026
+
+These are the **portal's displayed assignment counts**, not additional independent software-test results.
+
+| Track / item | Portal display | What this means |
+|---|---|---|
+| General AI Fluency | **25 / 26** | One item remains outstanding in the shown view |
+| Machine Learning | **10 / 10** | All ten assignments shown as submitted/completed in the plan |
+| Week 8 — Documentation and Demo Video (FL-09) | **Not started** | Needs a portal submission despite existing portfolio README and 3:07 recorded video |
+| Week 8 — Show It / Tell the Story | **Submitted** | Awaiting any separate review outcome |
+| Week 8 — The Plan to Keep Building | **Submitted** | Reminder and next NEXA case-study plan recorded |
+| Week 7 — Break Your Own Site / Plant Your Flag | **Submitted** | The screenshot shows these submitted, not fresh completion approval |
+| AI Fluency impact project | **Previously accepted** | Separate from this outstanding assignment |
+| AI Fluency completion credential | **Previously issued** | Does not automatically mark FL-09 submitted |
+
+The **3:07 narrated demonstration is of the AI/ML portfolio, not NEXA**. The NEXA public case study and its test results belong in a separate repository. Keep FL-09's portfolio evaluation (historical PageSpeed desktop 98, mobile 71–72; earlier static-link checks) distinct from NEXA Lighthouse 100/96/100/100.
+
+**Next action:** Submit the portfolio-specific README and video under the still-open FL-09 assignment, then confirm its portal status changes. Prior evidence in a different assignment is not a substitute for completing this entry.
+
+---
 
 ## Evaluation and limits
 
