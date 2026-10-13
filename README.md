@@ -15,7 +15,7 @@ This is a **private** repository for the source package of my AI/ML engineering 
 - `Yasmeen_Portfolio_Site.zip` — user-uploaded portfolio package.
 - `README.md` — review guide.
 
-**Reproducibility status: instructions documented; extracted-source local run not independently verified.** The source has been uploaded as a ZIP; the repository does not yet expose an extracted file tree, and its exact startup instructions have not been confirmed from an inspected archive. The commands below are **inspection steps**, not a claim that the build succeeds.
+**Reproducibility status: source archive available and local setup documented. The project owner reports having tested the portfolio previously; a fresh reviewer reproduction and exact archive-to-deployment parity have not been independently verified.** The source has been uploaded as a ZIP; the repository does not yet expose an extracted file tree, and its exact startup instructions have not been confirmed from an inspected archive. The commands below are **inspection steps**, not a claim that the build succeeds.
 
 ## Reproducible local setup — static portfolio
 
@@ -63,12 +63,12 @@ Yasmeen_Portfolio_Site/
 | Root files and static entry point | **Observed** | User-provided Finder screenshot, 14 October 2026 |
 | Minimum local preview procedure | **Documented** | Python 3 HTTP server command above |
 | ZIP archive and source code independently inspected | **Not yet verified** | Folder screenshot, not file-by-file inspection |
-| Local site started successfully | **Awaiting user test** | Screenshot / terminal confirmation requested |
-| All assets and interactions match deployment | **Awaiting comparison** | Run local smoke tests and record issues |
+| Local site started successfully | **Owner reports previous testing** | No fresh terminal output or independent reviewer reproduction supplied |
+| All assets and interactions match deployment | **Owner reports prior functional testing; exact ZIP parity unverified** | The supplied testing records do not establish byte-for-byte deployment parity |
 | Secret scan / sensitive content review | **Pending** | Verify archive before sharing access |
 | Netlify deployment configuration parity | **Not yet tested** | Deployed headers and redirects require separate checks |
 
-> **Accuracy statement:** This procedure is based on the visible static folder structure; its success is not yet demonstrated by a verified local test. The full source remains in the private ZIP, and the repository's public documentation separately describes limitations and historical evaluation results.
+> **Accuracy statement:** This procedure is based on the visible static folder structure. The owner reports previous testing, but an independent reproduction of this exact ZIP has not been recorded. The full source remains in the private ZIP, and the repository's public documentation separately describes limitations and historical evaluation results.
 
 ## FlyRank assignment status — portal screenshots, 14 October 2026
 
