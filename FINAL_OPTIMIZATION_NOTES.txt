@@ -1,0 +1,13 @@
+FINAL ONE-REDEPLOY BUILD — 2026-10-07
+
+Changes after Lighthouse mobile 72 / desktop 96:
+- Removed obsolete localhost FastAPI health fetch that caused a public-site console/network error.
+- Added duplicate contact-form submission guard.
+- Made Font Awesome non-render-blocking.
+- Kept Google Fonts non-render-blocking.
+- Preloaded and prioritized the hero/LCP WebP image.
+- Added Open Graph/Twitter social-share metadata and theme color.
+- Preserved optimized WebP project images, project content, links, CV, filters and Netlify Forms.
+- Kept caching/security headers.
+
+After deployment: test contact form once, verify project filters/links, then rerun PageSpeed.

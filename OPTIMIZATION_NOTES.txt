@@ -1,0 +1,8 @@
+Performance-optimized build — 7 Oct 2026
+- Preserved portfolio content, links, project cards and design.
+- Converted/resized hero + project screenshots to WebP.
+- Kept project images lazy-loaded and added explicit dimensions.
+- Prioritized the above-the-fold hero image for LCP discovery.
+- Made Google Fonts non-render-blocking with a noscript fallback.
+- Added Netlify security/cache headers.
+Deploy this folder (or the ZIP containing its contents) to Netlify.
